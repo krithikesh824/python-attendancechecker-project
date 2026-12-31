@@ -17,7 +17,7 @@ def get_student_name():
 def get_student_course():
     while True:
         verified = 0
-        student_course = str(input("Enter student name: "))
+        student_course = str(input("Enter student course: "))
 
         for character in student_course:
             if character in "0123456789":
